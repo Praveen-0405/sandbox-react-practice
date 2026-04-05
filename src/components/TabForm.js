@@ -40,7 +40,7 @@ const TabForm = () => {
       component: Interests,
       validate: () => {
         const errors = {};
-        if (!formValue.interests.length) {
+        if (formValue.interests.length == 0) {
           errors.interests = "Select Atleast One Interests";
         }
         setErrors(errors);
@@ -67,12 +67,10 @@ const TabForm = () => {
   };
 
   const prevTab = () => {
-    console.log(validate());
     validate() && setCurrentTab((prev) => prev - 1);
   };
 
   const nextTab = () => {
-    console.log(validate());
     validate() && setCurrentTab((prev) => prev + 1);
   };
 
@@ -97,6 +95,7 @@ const TabForm = () => {
           errors={errors}
           formValue={formValue}
           setFormValue={setFormValue}
+          validate={validate}
         />
       </div>
       {currentTab != 0 && (

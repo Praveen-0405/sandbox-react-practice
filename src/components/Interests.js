@@ -1,4 +1,4 @@
-const Interests = ({ formValue, setFormValue, errors }) => {
+const Interests = ({ formValue, setFormValue, errors, validate }) => {
   const { interests } = formValue;
 
   const handleChange = (e, field) => {
@@ -8,6 +8,7 @@ const Interests = ({ formValue, setFormValue, errors }) => {
         ? [...prevState.interests, field]
         : prevState.interests.filter((item) => item != field),
     }));
+    validate();
   };
 
   return (

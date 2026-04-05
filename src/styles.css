@@ -23,6 +23,16 @@
   height: 200px;
 }
 
-.error-msg: {
+.error-msg {
   color: red;
+}
+
+.stopwatch {
+  display: flex;
+  margin: 2px;
+}
+
+.stopWatchButton {
+  margin: 5px;
+  border-radius: 5px;
 }

@@ -1,4 +1,4 @@
-const Profile = ({ formValue, setFormValue, errors }) => {
+const Profile = ({ formValue, setFormValue, errors, validate }) => {
   const { name, age, email } = formValue;
 
   const handleChange = (event, field) => {
@@ -6,6 +6,7 @@ const Profile = ({ formValue, setFormValue, errors }) => {
       ...prevState,
       [field]: event.target.value,
     }));
+    validate();
   };
 
   return (
