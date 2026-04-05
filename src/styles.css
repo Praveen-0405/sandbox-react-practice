@@ -1,0 +1,28 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  cursor: pointer;
+}
+
+.tab {
+  margin: 2px;
+  border: 1px solid black;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.tab-container {
+  margin: 2px;
+  border: 1px solid black;
+  padding: 2px;
+  border-radius: 5px;
+  height: 200px;
+}
+
+.error-msg: {
+  color: red;
+}
